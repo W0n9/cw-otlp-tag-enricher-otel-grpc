@@ -2,14 +2,14 @@ module github.com/W0n9/cw-otlp-tag-enricher-otel-grpc
 
 go 1.26
 
-toolchain go1.26.1
+toolchain go1.27.5
 
 require (
-	github.com/aws/aws-lambda-go v1.54.0
-	github.com/aws/aws-sdk-go-v2 v1.41.7
+	github.com/aws/aws-lambda-go v1.55.1
+	github.com/aws/aws-sdk-go-v2 v1.51.2
 	github.com/matttproud/golang_protobuf_extensions/v2 v2.0.0
-	github.com/prometheus-community/yet-another-cloudwatch-exporter v0.63.0
-	go.opentelemetry.io/proto/otlp v1.10.0
+	github.com/prometheus-community/yet-another-cloudwatch-exporter v0.69.0
+	go.opentelemetry.io/proto/otlp v1.12.0
 	google.golang.org/grpc v1.81.1
 )
 
